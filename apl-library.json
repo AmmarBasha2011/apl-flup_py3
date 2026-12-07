@@ -1,0 +1,20 @@
+{
+  "name": "flup_py3",
+  "package": "flup-py3",
+  "version": "1.0.0",
+  "title": "مكتبة flup_py3 — مكتبة flup للغة APL للغة APL",
+  "description": "مكتبة flup للغة APL. كلمات عربية للغة APL تلف حزمة flup.",
+  "entry": "flup_py3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flup-py3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flup_py3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flup_py3"
+}
